@@ -15,4 +15,4 @@ For Docker:
 Edit a custom docker file to include this module.
 
 ## Configuration
-After activating this in your event configuration 
+After activating this in your event configuration. Go to the Settings → Registration ID. Select the products that should get an automatic registration ID.
